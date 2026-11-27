@@ -1,3 +1,4 @@
-# week-11
-Generative Adversarial Networks
-The pix2pix model file (over 25MB) is not included because of GitHub's file limit. It comes from the course materials folder 2_pix2pix and goes in the models/ folder to run the sketch."
+# Week 11 - sketch2x
+A series of 5 images made with pix2pix. The model file is not included because it is larger than GitHub's 25MB limit.
+
+By Leah Chakola.
